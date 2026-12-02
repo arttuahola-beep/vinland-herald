@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<title>The Vinland Herald &middot; Wednesday, 2 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--rule:#2a2824;--muted:#5a554b;--soft:#e9e1cc}
+*{box-sizing:border-box}
+.site-nav{background:var(--paper);border-bottom:1px solid var(--rule);font-family:"Old Standard TT",serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:6px 12px}
+.site-nav a{color:var(--ink);text-decoration:none;padding:0 14px}
+.site-nav a+a{border-left:1px solid var(--rule)}
+.site-nav a:hover,.site-nav a:focus{text-decoration:underline}
+body{margin:0;background:#d9d2c0;color:var(--ink);font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-size:15.5px;line-height:1.5}
+.sheet{max-width:1240px;margin:24px auto;background:var(--paper);padding:22px 34px 40px;box-shadow:0 2px 18px rgba(0,0,0,.18)}
+header.mast{text-align:center;border-bottom:4px double var(--rule);padding-bottom:6px}
+.topline{display:flex;justify-content:space-between;font-family:"Old Standard TT",serif;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--rule);padding-bottom:5px}
+.mastrow{display:grid;grid-template-columns:1fr 2.6fr 1fr;align-items:center;gap:18px;padding:10px 0 4px}
+.ear{border:1px solid var(--rule);padding:7px 9px;font-size:11.5px;line-height:1.4;text-align:left;font-family:"Old Standard TT",serif}
+.ear strong{display:block;font-size:11px;letter-spacing:.12em;border-bottom:1px solid var(--rule);margin-bottom:3px}
+h1.title{font-family:"UnifrakturMaguntia","Old English Text MT",serif;font-weight:400;font-size:clamp(40px,6.2vw,80px);margin:0;line-height:1;white-space:nowrap}
+.founded{font-family:"Old Standard TT",serif;font-style:italic;font-size:14px;margin-top:4px}
+.dateline{display:flex;justify-content:space-between;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:6px;padding:4px 0;font-family:"Old Standard TT",serif;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+h2,h3,h4{font-family:"Playfair Display",Georgia,serif;margin:0}
+.hed-lead{font-size:clamp(30px,3.9vw,50px);line-height:1.05;font-weight:900;margin:10px 0 8px;text-align:center}
+.lead .deck{font-size:19px;font-style:italic;font-weight:700;text-align:center;margin:0 0 10px;column-span:all}
+.cols2{column-count:2;column-gap:26px;column-rule:1px solid #9d968a}
+.cols2 p:first-of-type::first-letter{}
+.lead .byline{column-span:all;text-align:center}
+.byline{font-family:"Old Standard TT",serif;font-style:italic;font-size:13px;color:var(--muted);border-top:1px solid #9d968a;border-bottom:1px solid #9d968a;padding:3px 0;margin:6px 0 10px}
+p{margin:0 0 .72em;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.lead .cols2 > p:nth-of-type(2)::first-letter{float:left;font-family:"Playfair Display",serif;font-size:64px;line-height:.82;padding:4px 7px 0 0;font-weight:900}
+p.note{font-size:13px;color:var(--muted);text-align:left}
+.front-grid{display:grid;grid-template-columns:2.05fr 1fr;gap:0;margin-top:12px}
+.front-main{padding-right:24px;border-right:1px solid var(--rule)}
+.front-side{padding-left:22px}
+.hed-side{font-size:23px;line-height:1.12;font-weight:900;margin:8px 0 6px}
+.side .deck{font-size:15px;font-style:italic;font-weight:700;margin-bottom:4px;line-height:1.25}
+.story.side{border-bottom:2px solid var(--rule);padding-bottom:10px;margin-bottom:12px;font-size:14.5px}
+.briefs{background:var(--soft);padding:10px 12px;font-size:13.5px;border-top:3px solid var(--rule)}
+.briefs h4,.boxed h4,.review h4{font-size:14px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--rule);margin-bottom:6px;padding-bottom:2px}
+.page.inner{margin-top:34px;border-top:4px double var(--rule);padding-top:6px}
+.pagebar{display:flex;justify-content:space-between;font-family:"Old Standard TT",serif;font-size:12px;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid var(--rule);padding-bottom:4px;margin-bottom:10px}
+.pagebar span:first-child{font-weight:700}
+.inner-cols{column-count:3;column-gap:26px;column-rule:1px solid #9d968a}
+.inner-cols article, .inner-cols aside{break-inside:auto}
+.hed{font-size:27px;line-height:1.1;font-weight:900;margin:4px 0 6px;break-after:avoid}
+.inner-cols .deck{font-size:15.5px;font-style:italic;font-weight:700;line-height:1.25;margin-bottom:4px}
+.inner-cols article.story{margin-bottom:18px;padding-bottom:10px;border-bottom:2px solid var(--rule)}
+.boxed{border:1px solid var(--rule);padding:9px 11px;margin:0 0 16px;font-size:13.5px;break-inside:avoid;background:#fbf8ef}
+.review{background:var(--soft);border-top:3px solid var(--rule);border-bottom:3px solid var(--rule);padding:10px 12px;font-size:13.5px;margin-top:10px}
+.editorial{border:2px solid var(--rule);padding:12px 14px;margin-bottom:16px;background:#fbf8ef}
+.edlabel{font-family:"Old Standard TT",serif;text-transform:uppercase;letter-spacing:.2em;font-size:12px;text-align:center;border-bottom:1px solid var(--rule);padding-bottom:3px;margin-bottom:6px}
+.hed-ed{font-size:26px;font-style:italic;text-align:center;margin:4px 0 10px}
+footer{margin-top:30px;border-top:4px double var(--rule);padding-top:8px;font-size:12px;color:var(--muted);text-align:center;font-family:"Old Standard TT",serif}
+@media (max-width:980px){.inner-cols{column-count:2} .mastrow{grid-template-columns:1fr 1fr} .mastrow .brand{grid-column:1/-1;order:-1} }
+@media (max-width:720px){
+ .sheet{margin:0;padding:14px 14px 28px}
+ .front-grid{grid-template-columns:1fr} .front-main{padding-right:0;border-right:none;border-bottom:2px solid var(--rule);padding-bottom:10px;margin-bottom:12px} .front-side{padding-left:0}
+ .cols2,.inner-cols{column-count:1}
+ .topline,.dateline{font-size:10.5px} .dateline{flex-wrap:wrap;gap:6px}
+ .mastrow{grid-template-columns:1fr} h1.title{white-space:normal;font-size:44px}
+}
+</style></head>
+<body>
+<nav class="site-nav" aria-label="The Vinland Herald"><a class="nav-home" href="../../">Front page</a><a class="nav-archive" href="../../archive/">Archive</a></nav>
+<div class="sheet">
+<header class="mast">
+<div class="topline"><span>Vol. CLX &middot; No. 49,366</span><span>The Commonwealth&rsquo;s Newspaper of Record</span><span>Price VKR 18</span></div>
+<div class="mastrow">
+ <div class="ear"><strong>WEATHER</strong><em>Karontoborg:</em> Cold and clear, with a light north wind; high −4°C, low −11°C.<br><em>Hokelgard:</em> Sunny and very cold; high −5°C, low −13°C.<br><em>Stadakona:</em> Clear; high −8°C, low −16°C.<br><em>Leifsbudir:</em> Bright spells, cloud later; 0°C; Helluland Sea moderate.</div>
+ <div class="brand"><h1 class="title">The Vinland Herald</h1><div class="founded">Founded 1867 &middot; Karontoborg</div></div>
+ <div class="ear"><strong>MARKETS</strong>(Tuesday close)<br>KXC Composite 20,999 (+0.5%)<br>VKR/USD 7.07 (−0.1%)<br>VKR/EUR 8.06<br>NOK 0.653 VKR<br>CNY 0.976 VKR<br>10-yr Commonwealth 3.95%<br>Benchmark crude $116.39 (+2.5%)<br>Gold $3,781/oz</div>
+</div>
+<div class="dateline"><span>Karontoborg &middot; Hokelgard</span><span>Wednesday, 2 December 2026</span><span>Late Edition</span></div>
+</header>
+<section class="page front"><div class="front-grid"><div class="front-main"><article class="lead"><h2 class="hed-lead">Landvern Tables Its Rule: No Cut Without a Vote</h2><div class="cols2"><h3 class="deck">The draft says any order reducing the training number would not take effect unless the People&rsquo;s Thing approved it; the Ministry will study it; the steelworkers&rsquo; count closes tomorrow</h3>
+<p class="byline">By Sunniva Rask, Political Correspondent</p>
+<p>Landvern tabled its draft rule on the steel training number on Tuesday afternoon. It goes further than many expected.</p>
+<p>The text is three sentences long. It says that any order reducing the number of training places under the steel contract must be laid before the People&rsquo;s Thing. It says such an order &ldquo;shall not take effect unless the Thing approves it by resolution&rdquo;.</p>
+<p>That would give the Thing a vote before any cut, not a report after it. The Finance Minister&rsquo;s letter to the steelworkers&rsquo; union, sent on Monday evening, promised only that a new order would be &ldquo;reported to&rdquo; the Thing within ten days.</p>
+<p>&ldquo;The Minister wrote down the gap on Monday. On Tuesday we wrote down how to close it,&rdquo; Bjarne Tollefsrud, Landvern&rsquo;s leader, said. &ldquo;Three sentences. Anyone can read them in a minute. We ask only that the Thing reads them before the spring.&rdquo;</p>
+<p>The Finance Ministry said it would study the draft. It did not say whether the Government would support it.</p>
+<p>The draft cannot be debated until the People&rsquo;s Thing returns in the new year. The steelworkers will finish their count first. It closes at noon tomorrow.</p>
+<p class="note"><em>Page 2. The Herald&rsquo;s View, Page 9.</em></p></div></article></div><div class="front-side"><article class="story side"><h2 class="hed-side">Nearly One Flu Test in Three Is Positive</h2><h3 class="deck">The Public Health Agency&rsquo;s figures show 32 per cent of tests positive, up from 27 per cent; the hospitals keep their visiting rules</h3>
+<p class="byline">By Gunnhild Paquette, Science Correspondent</p>
+<p>Nearly one flu test in three was positive last week. The Commonwealth Public Health Agency published its weekly figures early this morning.</p>
+<p>They show 32 per cent of tests positive. The week before, the figure was 27 per cent. Two weeks ago it was 20 per cent.</p>
+<p>The Agency said the rise was slower than the week before, but still &ldquo;steep&rdquo;. Four large hospitals in Karontoborg limit visiting to one visitor per patient. They review their rules on Monday.</p>
+<p class="note"><em>Page 6.</em></p></article><article class="story side"><h2 class="hed-side">IN BRIEF</h2><p><strong>The Red Sea.</strong> The kingdom says it shot down missiles and drones aimed at its capital; three tankers strike mines at the mouth of the Gulf. Page 4.</p>
+<p><strong>Markets.</strong> Shares rise 0.5 per cent and close one point short of 21,000; crude rises 2.5 per cent. Page 3.</p>
+<p><strong>Shipping.</strong> The Shipowners&rsquo; Association tells members the Cape route adds ten to twelve days each way. Page 4.</p>
+<p><strong>Hvelv.</strong> The company says it will &ldquo;cooperate fully&rdquo; with the Attorney General. Page 5.</p>
+<p><strong>Sport.</strong> The Pilots visit the Storm tonight without Sindre Kawennote. Page 8.</p></article></div></div></section><section class="page inner"><div class="pagebar"><span>Page Two &middot; The Great Thing</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">Three Sentences, and a Vote</h2><h3 class="deck">What Landvern&rsquo;s draft says, and what it would change</h3>
+<p class="byline">By Sunniva Rask, Political Correspondent</p>
+<p>Landvern&rsquo;s draft rule was handed to the clerks of the People&rsquo;s Thing at about three o&rsquo;clock on Tuesday afternoon. Landvern published it on its website an hour later, as it had said it would.</p>
+<p>The draft has three sentences.</p>
+<p>The first says it applies to &ldquo;any ministerial order that sets the number of training places to be provided under the steel contract&rdquo;.</p>
+<p>The second says that any order reducing that number &ldquo;shall be laid before the People&rsquo;s Thing&rdquo;.</p>
+<p>The third says that such an order &ldquo;shall not take effect unless the Thing approves it by resolution&rdquo;.</p></article><aside class="boxed"><h4>What it would change</h4><p>Today the number of 180 places a year is set by a ministerial order. The Finance Minister&rsquo;s letter of Monday said it could be changed only by a further order. Any such order would be reported to the People&rsquo;s Thing within ten days of being made.</p>
+<p>Under the draft, the Thing would not simply be told. It would have to vote yes before a cut could take effect. If it did not vote, the cut would not happen.</p>
+<p>The draft does not touch a rise in the number. A Landvern member said that was deliberate. &ldquo;Nobody is afraid of more training places,&rdquo; she said. &ldquo;The rule is about cuts, because cuts are what people are afraid of.&rdquo;</p></aside><aside class="boxed"><h4>What it leaves out</h4><p>The draft does not mention the borrowing in the autumn statement or the steel contract&rsquo;s money. It does not set a time limit for the Thing&rsquo;s vote. A Landvern member said that was also deliberate.</p>
+<p>A lawyer who advises one of the groups in the Thing said the draft was short but workable. He said a time limit might be added in committee. &ldquo;Otherwise a cut could wait for months.&rdquo;</p></aside><aside class="boxed"><h4>The Ministry</h4><p>A Finance Ministry spokesman said: &ldquo;We have received the draft and we will study it.&rdquo; He would not say whether the Minister, Ingrid Solbakk, thought it necessary. He said her letter to the union &ldquo;speaks for itself&rdquo;.</p></aside><aside class="boxed"><h4>The other groups</h4><p>Labour said nothing new on Tuesday. It has said it will study the draft. Its leader, Liv Karhagen, has promised to publish her party&rsquo;s motion for a spring review of the borrowing by Christmas.</p>
+<p>The two smaller groups that voted for the autumn statement did not comment.</p></aside><article class="story"><h2 class="hed">The Members&rsquo; Meetings</h2><h3 class="deck">Quiet rooms, and one question asked again and again: why ten days after, and not before?</h3>
+<p class="byline">By Sunniva Rask</p>
+<p>The steelworkers&rsquo; union held its first members&rsquo; meetings since the Minister&rsquo;s letter on Monday and Tuesday evenings. At each, an official read the letter out in full.</p>
+<p>People who attended said the meetings were quiet. Most of the questions were about one line: that a new order would be reported to the People&rsquo;s Thing &ldquo;within ten days of being made&rdquo;.</p>
+<p>&ldquo;People asked why ten days after, and not before,&rdquo; a member at one Laukvik meeting said. &ldquo;The official said that was the honest answer. Nobody shouted. People listened, and then they went home to think.&rdquo;</p>
+<p>The union has not said how many members have voted. The count closes at noon tomorrow. The result is expected later in the day.</p>
+<p>The union&rsquo;s leaders still recommend the contract. They have said they will not campaign against their own recommendation.</p></article><aside class="boxed"><h4>Sørstrand</h4><p>Sørstrand Steel said nothing new on Tuesday. It has said it will meet the union after the count to discuss the planned pause of one of its two strip lines in Laukvik from 4 January.</p></aside><article class="story"><h2 class="hed">The Week Ahead</h2><p class="note"><em>Herald staff</em></p>
+<p><strong>Today.</strong> Hockey: the Pilots visit the Storm; the Lakers visit the Rapids.</p>
+<p><strong>Thursday 3 December.</strong> Steelworkers&rsquo; count closes at noon. Glimra&rsquo;s board publishes its letter to investors before the market opens. The larger war-risk insurer reviews its Red Sea rates again. The chip maker&rsquo;s chief answers lawmakers in public abroad.</p>
+<p><strong>Friday 4 December.</strong> Status committee finding on the Shield Intertie. Defence Minister&rsquo;s second weekly update. Archive weekly report; the Keeper will speak. Jobs figures in the largest foreign economy.</p>
+<p><strong>Saturday 5 December.</strong> <em>The Night Ferry</em> closes.</p>
+<p><strong>Monday 7 December.</strong> The four hospitals review their visiting rules.</p>
+<p><strong>Later.</strong> The central bank of the largest foreign economy decides on rates next week. Kjipuktuk College shows close 12 December. Labour&rsquo;s motion text by Christmas. Food firms&rsquo; replies due 31 December. Lakes road-study window closes 1 January. Sørstrand strip-line pause from 4 January. Attorney General&rsquo;s decision on charges not before January. Central Bank decision in the new year. Treasury review of the half-weight rule by the end of February.</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Three &middot; Karontoborg & The Economy</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">Shares Rise, and Stop Just Short of 21,000</h2><h3 class="deck">The KXC gains for a fifth day; crude climbs 2.5 per cent on attacks in the Red Sea and the Gulf; the ten-year yield reaches 3.95 per cent</h3>
+<p class="byline">By Tomas Nygaard</p>
+<p>The KXC Composite rose 111 points, or 0.5 per cent, to 20,999 on Tuesday. It was the index&rsquo;s fifth gain in a row. It closed one point short of 21,000.</p>
+<p>&ldquo;One point,&rdquo; a Karontoborg trader said. &ldquo;Everyone on the floor noticed. Nobody will remember it by Friday.&rdquo;</p>
+<p>The largest foreign market rose 0.8 per cent, its third gain in a row. Computing and chip shares led it again. Figures there showed that job openings had risen to their highest level in about two and a half years. A survey of factories was also stronger than expected.</p>
+<p>Shares in Glimra Compute rose 1.0 per cent. The board will publish its letter to investors before the market opens on Thursday.</p></article><aside class="boxed"><h4>Asia this morning</h4><p>Chip-heavy markets in Asia rose by 2 to 3 per cent early on Wednesday, following the gains abroad. One large market in the region fell about 1 per cent.</p></aside><aside class="boxed"><h4>The dollar and the krona</h4><p>The krona eased to 7.07 to the dollar, from 7.06. The dollar rose again against a basket of currencies, to its highest level in about twenty months.</p>
+<p>The krona was unchanged against the euro at 8.06 and against the NOK at 0.653. It was also unchanged against the yuan, at 0.976.</p>
+<p>Traders said the strong jobs figures abroad made a second rise in rates there, in January, more likely. A first rise next week is already all but certain.</p></aside><aside class="boxed"><h4>Bonds</h4><p>The Commonwealth&rsquo;s ten-year yield rose to 3.95 per cent, from 3.90. It has risen for three working days in a row.</p>
+<p>Yields abroad rose sharply again, on the jobs figures and the higher price of oil.</p>
+<p>&ldquo;Our yields are following theirs at a distance,&rdquo; an economist at a Karontoborg bank said. &ldquo;That distance is what the Central Bank&rsquo;s four votes bought on 19 November. It is narrowing a little each day.&rdquo;</p>
+<p>The Central Bank of Vinland held its rate at 3.50 per cent on 19 November by four votes to three. Its next decision is in the new year.</p></aside><aside class="boxed"><h4>Oil and gold</h4><p>Benchmark crude rose $2.84, or 2.5 per cent, to $116.39 a barrel. Traders said three reports moved the price. The kingdom said it had shot down missiles and drones aimed at its capital and its east. Fires broke out at energy sites in its south. And three tankers struck mines at the mouth of the Gulf.</p>
+<p>Gold slipped $5 to $3,781 an ounce, as the dollar rose.</p></aside><aside class="boxed"><h4>Mortgages</h4><p>Lakes lenders left their rates unchanged on Tuesday. One lender quotes 7.4 per cent for a five-year fixed loan. Most quote 7.2 or 7.3 per cent.</p></aside><article class="story"><h2 class="hed">Glimra: One Day to the Letter</h2><p class="byline">By Ingvild Sørhus, Technology Correspondent</p>
+<p>Glimra Compute&rsquo;s board said nothing new on Tuesday. Its letter to investors will be posted on the company&rsquo;s website before the market opens on Thursday.</p>
+<p>Three pension funds and an insurer, who together hold a little over 9 per cent of the company, asked the board last Tuesday to explain how it moved, in eleven days, from saying that its chief executive, Viggo Tharaldsen, had broken the firm&rsquo;s rules to bringing him back.</p>
+<p>A manager at one of the funds said: &ldquo;We will say what we think on Thursday, not before.&rdquo;</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Four &middot; The World</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">Missiles Over the Capital, Fires in the South</h2><h3 class="deck">The kingdom says it shot down missiles and drones aimed at its capital and its east; the rebels claim new strikes on two of its Red Sea ports</h3>
+<p class="byline">By Halldor Vik, Defence Correspondent</p>
+<p>The neighbouring kingdom said on Tuesday that its air defences had shot down missiles and drones aimed at its capital and at its oil-rich east. It blamed the rebels it has been fighting.</p>
+<p>Fires broke out on the same day at energy sites in the kingdom&rsquo;s south. The kingdom&rsquo;s energy ministry said some work at the sites had been stopped while the fires were put out. The kingdom said seventy-three civilians had been hurt in attacks on towns and plants in the south, among them women and children.</p>
+<p>The kingdom-led coalition called the attacks &ldquo;a dangerous escalation&rdquo;. It said it would take &ldquo;the necessary measures&rdquo; against those who launched them.</p></article><aside class="boxed"><h4>The ports</h4><p>Early on Wednesday the rebels said they had struck the kingdom&rsquo;s largest Red Sea port and a smaller port in its south. They said the strikes were a reply to the kingdom&rsquo;s raids on their own main port.</p>
+<p>The coalition&rsquo;s spokesman confirmed that the southern port had been hit. He said the damage was minor and no one had been hurt. He said nothing about the largest port. On Sunday the rebels had also claimed a strike there. The kingdom did not confirm that either.</p>
+<p>Port schedules showed ships still arriving at the largest port this morning.</p></aside><aside class="boxed"><h4>Why it matters here</h4><p>The kingdom&rsquo;s Red Sea ports have become one of the main routes for oil and goods that once passed through the strait at the mouth of the Gulf. This week the attacks have reached ports, plants and towns across the kingdom.</p>
+<p>&ldquo;For a month the question was the sea,&rdquo; an analyst in Karontoborg said. &ldquo;Now it is the land as well. Insurers price the sea. The land is harder to price.&rdquo;</p></aside><article class="story"><h2 class="hed">Three Tankers Hit by Mines in the Gulf</h2><p class="byline">By Halldor Vik</p>
+<p>Three oil tankers struck sea mines on Tuesday as they tried to leave the Gulf, a navy in the region said. It said one of the ships caught fire. All three, it said, had been using a route through waters it had closed.</p>
+<p>The tankers were not named, and their flags were not given. There was no report of the crews. None of the reports could be confirmed.</p>
+<p>No group has said it laid the mines. Ships have been hit by mines in the same waters several times in the past three weeks.</p></article><article class="story"><h2 class="hed">The Shipowners Count the Days</h2><h3 class="deck">The association&rsquo;s letter sets out the insurers&rsquo; terms, repeats its advice to stay out of the kingdom&rsquo;s ports, and says the Cape route adds ten to twelve days each way</h3>
+<p class="byline">By Halldor Vik</p>
+<p>The Karontoborg Shipowners&rsquo; Association sent its promised letter to members on Tuesday.</p>
+<p>The letter sets out what members&rsquo; ships now pay for war-risk cover in the Red Sea. The larger Karontoborg insurer has raised its rate twice in two weeks, most recently by about 5 per cent on 23 November. The smaller raised its rate by about 4 per cent a week ago. The letter repeats the association&rsquo;s advice that members&rsquo; ships should not call at the kingdom&rsquo;s ports for now.</p>
+<p>It also sets out the cost of the other choice. A ship that sails round the Cape instead of through the Red Sea adds about ten to twelve days each way, the letter says, depending on its speed and its port.</p>
+<p>&ldquo;We put both numbers on one page,&rdquo; said Sigrid Holme, the association&rsquo;s director. &ldquo;What it costs to sail through, and what it costs to sail round. Our members can do the sum. Most of them already have.&rdquo;</p>
+<p>The number of Vinlandic-flagged ships taking the long route round the Cape rose to thirty-four, from thirty-three.</p></article><aside class="boxed"><h4>The insurers</h4><p>Karontoborg&rsquo;s larger war-risk insurer said nothing new on Tuesday. It will review its Red Sea rates again on Thursday, &ldquo;or sooner if events require&rdquo;.</p>
+<p>The smaller insurer said on Tuesday that it was &ldquo;reviewing&rdquo; its rates. It gave no date.</p></aside><article class="story"><h2 class="hed">Frigates: Update Due Friday</h2><p class="byline">By Halldor Vik</p>
+<p>The Defence Ministry said nothing new on Tuesday about VNS <em>Gudrid</em> and VNS <em>Kjipuktuk</em>. The two frigates escort merchant ships at sea and do not enter the kingdom&rsquo;s ports.</p>
+<p>Defence Minister Ragnhild Bjornstad&rsquo;s second weekly update is due on Friday. Her first said the frigates had escorted ten merchant ships in a week with no incidents.</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Five &middot; Nations & The Shield</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">Hvelv Says It Will Cooperate Fully</h2><h3 class="deck">The company makes its first statement since saying it was &ldquo;studying&rdquo; the review; the Attorney General&rsquo;s decision on charges will not come before January</h3>
+<p class="byline">By Mary Kanatiio Berg, Constitutional Affairs Correspondent, Hokelgard</p>
+<p>Hvelv Systems said on Tuesday that it would &ldquo;cooperate fully with the Attorney General&rdquo; as he decides whether to bring charges over the breach at the Archive of the Constitutional Peoples.</p>
+<p>It was the company&rsquo;s first statement since Saturday, when it said it was &ldquo;studying the review&rdquo;.</p>
+<p>&ldquo;Hvelv will cooperate fully with the Attorney General and will answer any question his office asks,&rdquo; a spokesman said. He would not say whether the company accepted the review&rsquo;s findings. &ldquo;The review has not been published, and it would not be right for us to discuss it first.&rdquo;</p>
+<p>The Attorney General&rsquo;s office said on Monday that he would not decide on charges before January.</p>
+<p>The review covers two questions. The first is why Hvelv failed to meet the Privacy Ombud&rsquo;s orders of 1 October to hand over its records. The second is why an automated alert raised by Hvelv&rsquo;s own monitoring on 24 August was never passed up the chain before the server holding the July recordings was switched off three days later.</p>
+<p>The review was delivered to the Ombud, Henrik Salo, and to the Minister for Digital Affairs, Kari Lindqvist. It will stay private until the Attorney General has decided.</p>
+<p>The First Peoples&rsquo; Assembly did not comment.</p></article><article class="story"><h2 class="hed">Two Days to the Keeper</h2><p class="byline">By Mary Kanatiio Berg</p>
+<p>The Keeper of the Archive, Annie Tsawenhohi Grann, will present the Archive&rsquo;s weekly report herself on Friday and take questions. Her office said nothing more on Tuesday about what she would say.</p>
+<p>It will be her first public appearance since early November. All fifteen households whose recordings were taken in July have now been reached by the Archive.</p></article><article class="story"><h2 class="hed">Still No Answer for the Cree Council</h2><p class="byline">By Mary Kanatiio Berg</p>
+<p>The Finance Ministry has still not replied to the Kaniapiskau Cree Council&rsquo;s letter of 25 November. The Council asked for a firm date in January for the meeting about the new road north, and for the Ministry to name the routes it is considering.</p>
+<p>A Council spokeswoman said on Tuesday: &ldquo;We wrote last Wednesday. We are still waiting.&rdquo;</p>
+<p>The status committee of the Provincial Thing will publish its finding on the Shield Intertie dispute on Friday.</p></article><article class="story"><h2 class="hed">Twenty-Nine Days</h2><p class="byline">By Mary Kanatiio Berg</p>
+<p>The Lakes government&rsquo;s comment window on the terms of its road study closes on 1 January. Twenty-nine days remain.</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Six &middot; Science & Technology</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">Flu Tests Reach 32 Per Cent</h2><h3 class="deck">The rise is slower than last week&rsquo;s but still &ldquo;steep&rdquo;, the Agency says; hospitals see more patients over sixty-five and more young children</h3>
+<p class="byline">By Gunnhild Paquette, Science Correspondent</p>
+<p>Nearly one flu test in three was positive last week. The Commonwealth Public Health Agency published its weekly figures early this morning. They show 32 per cent of tests positive, up from 27 per cent the week before.</p>
+<p>The rise of five points was smaller than the week before, when the figure jumped by seven. The Agency said that did not mean the season had turned.</p>
+<p>&ldquo;A slower rise is still a rise, and this one is steep,&rdquo; an Agency official said. &ldquo;We do not yet see the top. We expect more people in hospital next week than this week.&rdquo;</p>
+<p>The Agency said hospitals across the country were seeing more admissions for flu. Most were people over sixty-five and young children. It said the Lakes and the coast were still the worst-hit regions.</p></article><aside class="boxed"><h4>The hospitals</h4><p>Four large Karontoborg hospitals limit visiting to one visitor per patient at a time. The fourth, on the North Bank, began doing so on Tuesday. All four will review their rules on Monday.</p>
+<p>There are exceptions for children, for patients at the end of life and for women in labour.</p></aside><aside class="boxed"><h4>The vaccine</h4><p>The Agency said on Monday that bookings for flu vaccination had risen by about a third in a week. It said there was enough vaccine for everyone who is eligible. The vaccine takes about two weeks to work.</p>
+<p>The advice has not changed. People over sixty-five and other vulnerable groups should be vaccinated now. People who are ill should stay at home and should not visit hospitals.</p></aside><article class="story"><h2 class="hed">The Chip Maker&rsquo;s Chief: Twelve Hours, and Unhappy Lawmakers</h2><h3 class="deck">The private session abroad ran into the night; the public hearing is tomorrow</h3>
+<p class="byline">By Ingvild Sørhus, Technology Correspondent</p>
+<p>The chief executive of the world&rsquo;s largest maker of computing chips spent about twelve hours answering lawmakers&rsquo; questions in private on Tuesday, in the largest foreign economy.</p>
+<p>He told them he did not believe he had passed sensitive information to anyone. He said his company had kept to every rule on where its chips may be sold.</p>
+<p>Two of the senior lawmakers in the room said afterwards that they were not satisfied. One said the chief had shown &ldquo;a wilful blindness&rdquo; to the risks around his company&rsquo;s chips. Another said he had too often said he could not recall.</p>
+<p>The company&rsquo;s board removed him earlier this month and then, within days, brought him back. Its chief lawyer is due before the same lawmakers today. The chief himself will answer questions in public tomorrow.</p></article><aside class="boxed"><h4>Closer to home</h4><p>Glimra&rsquo;s board publishes its own account of a similar decision tomorrow morning. The two will be read side by side in Karontoborg.</p></aside><article class="story"><h2 class="hed">Ten Replies</h2><p class="byline">By Ingvild Sørhus</p>
+<p>Two more food firms replied to Kari Lindqvist&rsquo;s letters on Tuesday. Ten of the sixty-one have now answered. The rest have until 31 December. Kaldhus Logistics is working normally.</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Seven &middot; Arts & Culture</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">A Queue for the Returns</h2><h3 class="deck">Every seat for the last week of The Night Ferry is sold; on Tuesday people waited in the cold before the box office opened</h3>
+<p class="byline">By Oda Fjellstad, Arts Critic</p>
+<p>There was a queue outside the Old Quarter Playhouse before its box office opened on Tuesday morning. About thirty people waited in the cold for returned tickets to <em>The Night Ferry</em>.</p>
+<p>Every seat for the play&rsquo;s last week is sold, including the extra matinee on Saturday afternoon. The returns list opens each morning.</p>
+<p>A theatre spokeswoman said a few seats came back most days. &ldquo;We cannot promise anyone a ticket,&rdquo; she said. &ldquo;We can promise that every seat which comes back will be sold to the person at the front of the queue.&rdquo;</p>
+<p>The play, about two sisters and the last night of a river ferry, closes on Saturday.</p></article><article class="story"><h2 class="hed">The Gallery in Kjipuktuk</h2><p class="byline">By Oda Fjellstad</p>
+<p>Ingeborg Sylliboy&rsquo;s tide-chart prints and Halvard Denny&rsquo;s burnt-wood panels remain at the harbour gallery of the Kjipuktuk College of Art until 12 December. The gallery is open late on Thursdays, until eight. Ten days remain.</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Eight &middot; Sport</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="story"><h2 class="hed">Storm and Pilots: the Game of the Week</h2><h3 class="deck">The leaders arrive in Stadakona without Kawennote and after two defeats; a Storm win in regulation would draw them level</h3>
+<p class="byline">By Kjetil Hammer</p>
+<p>The Sundgard Pilots visit the Stadakona Storm tonight. It is the most important game of the week, and perhaps of the month.</p>
+<p>The Pilots lead the league by two points. The Storm have a game in hand. A Storm win in regulation would take them level on points, with that game still to play.</p>
+<p>The Pilots have lost their last two games. They will be without Sindre Kawennote, who is out for two to three weeks with a new injury.</p>
+<p>&ldquo;We do not play against the Pilots&rsquo; list of injuries. We play against the Pilots,&rdquo; the Storm coach said on Tuesday. &ldquo;They are first for a reason. If we want what they have, we have to take it from them on the ice.&rdquo;</p></article><aside class="boxed"><h4>A young forward</h4><p>The Pilots said on Tuesday that they had called up a young forward from their reserve side to fill Kawennote&rsquo;s place. They will name him at this morning&rsquo;s skate.</p>
+<p>The Storm lost in Forsgard on Saturday, their second defeat by the Rapids in eight days.</p></aside><aside class="boxed"><h4>Lakers at Rapids</h4><p>In the other game tonight the Karontoborg Lakers visit the Forsgard Rapids. The Rapids are third, one point behind the Storm. A win would lift them above the Storm, for one night at least.</p>
+<p>The Lakers are last, with nine points from eighteen games.</p></aside><article class="story"><h2 class="hed">The Table</h2><p class="byline">By Kjetil Hammer</p>
+<p>There were no games on Tuesday. The table is unchanged.</p>
+<p>The Pilots are 9–4–2, with 20 points from 15 games. The Storm are 9–5, with 18 points from 14 games. The Forsgard Rapids are 8–5–1, with 17 points from 14 games. The Laukvik Lynx are 7–9, with 14 points from 16 games. The Hokelgard Royals are 6–6, with 12 points from 12 games. The Karontoborg Lakers are 4–13–1, with 9 points from 18 games.</p>
+<p>Both games start at seven o&rsquo;clock. Results in tomorrow&rsquo;s Herald.</p></article></div></section><section class="page inner"><div class="pagebar"><span>Page Nine &middot; Opinion</span><span>The Vinland Herald</span><span>Wednesday, 2 December 2026</span></div><div class="inner-cols"><article class="editorial"><div class="edlabel">The Herald&rsquo;s View</div><h2 class="hed-ed">Ask the Thing First</h2>
+<p>On Monday the Finance Minister told the steelworkers the truth about their training number. One minister made it, and one minister could change it. The People&rsquo;s Thing would be told within ten days.</p>
+<p>On Tuesday Landvern tabled three sentences to change that. Any order cutting the number would be laid before the Thing. It would not take effect unless the Thing voted for it.</p>
+<p>We have argued for something like this since the autumn statement was laid. We welcome the draft. It is short, it is clear, and it does one thing.</p></article><aside class="boxed"><h4>Why it is sound</h4><p>The training number is not a small detail. It was the reason many steelworkers were willing to accept the contract. It is a promise to young people in Laukvik and elsewhere that there will be places for them to learn a trade.</p>
+<p>A promise like that should not depend only on the goodwill of whoever holds the Finance Ministry in two years&rsquo; time. If it is to be cut, the Thing that approved the statement should have to agree. That is not a burden on good government. It is good government.</p>
+<p>The draft does not stop a future minister from changing the number. It asks her to persuade the Thing first. A minister with a good reason should find that easy. One without should find it hard.</p></aside><aside class="boxed"><h4>What the draft still needs</h4><p>The draft has no time limit, so a cut could wait for months. Landvern says that is the purpose. We are not so sure. A rule that protects a promise should not also freeze the Government in an emergency. A committee could add a sensible limit, such as a vote within forty days, without weakening the principle.</p>
+<p>That is a detail for the new year. It should not delay the debate.</p></aside><aside class="boxed"><h4>What the Ministry should do</h4><p>The Ministry says it will study the draft. That is a reasonable first answer for one afternoon. It should not be the last one.</p>
+<p>The Minister said on Monday that the number is &ldquo;in force and binding&rdquo;. If she means it, a rule that asks the Thing before any cut costs her nothing. We hope she will say so before the Thing returns.</p></aside><aside class="boxed"><h4>What the steelworkers decide</h4><p>None of this changes the vote that closes at noon tomorrow. The draft cannot be debated before January. The members must decide on the contract as it stands and on the letter as it was written.</p>
+<p>Reports from the meetings say the rooms were quiet and the questions serious. That is how such a vote should be. We will report the result tomorrow, whatever it is.</p></aside><aside class="boxed"><h4>The flu</h4><p>Nearly one test in three is positive, and the Agency does not yet see the top. If you are over sixty-five, or care for someone who is, book the vaccine today. If you are ill, stay at home.</p></aside><aside class="review"><h4>From the Other Papers</h4><p><strong>The Financial Vinlander:</strong> &ldquo;Three sentences, one vote. Landvern has written the shortest rule of the session. It may also prove the hardest to argue against.&rdquo;</p>
+<p><strong>The Free Thing</strong> (Hokelgard): &ldquo;On Monday the Minister said the Thing would be told. On Tuesday Landvern asked why it should not be asked. The Ministry is studying the question. So are the steelworkers.&rdquo;</p>
+<p><strong>The New World Review:</strong> &ldquo;A rule with no time limit is a rule with a loophole facing the other way. Fix it in committee and pass it.&rdquo;</p>
+<p><strong>The Northern Star:</strong> &ldquo;Thirty-two per cent. Book the vaccine. Visit by telephone.&rdquo;</p>
+<p><strong>The Atlantic Chronicle:</strong> &ldquo;Missiles over a capital, fires in the south, mines in the Gulf. The Cape route is ten to twelve days longer. It is starting to look short.&rdquo;</p>
+<p><strong>The Karontoborg Post:</strong> &ldquo;NO KAWENNOTE, NO EXCUSES&#8201;&mdash;&#8201;STORM WANT THE TOP SPOT TONIGHT&rdquo;</p>
+<p class="note"><em>The Vinland Herald is published daily by Herald House Publishing, New Harbour, Karontoborg. Corrections: the Herald corrects errors of fact on page two. © 2026.</em></p></aside></div></section>
+<footer>The Vinland Herald is published daily by Herald House Publishing, New Harbour, Karontoborg. Corrections: the Herald corrects errors of fact on page two. © 2026.</footer>
+</div></body></html>
